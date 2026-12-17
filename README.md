@@ -2,11 +2,46 @@
   <img src="assets/icon.png" width="120" alt="OneClaw Logo" />
 </p>
 
-<h1 align="center">🦀 OneClaw</h1>
+<h1 align="center">OneClaw</h1>
 
 <p align="center">
-  <strong>One Minute Install, One OpenClaw.</strong><br/>
-  一分钟装好，即刻开聊。零配置、零依赖的 <a href="https://github.com/openclaw/openclaw">OpenClaw</a> 桌面客户端。
+  <strong>A proactive personal AI agent with long-term memory.</strong><br/>
+  <a href="https://www.oneclaw.net">www.oneclaw.net</a> · <a href="https://www.oneclaw.net/download">Download OneClaw Desktop</a> · <a href="https://www.oneclaw.net/about">About</a>
+</p>
+
+> [!IMPORTANT]
+> **This repository is the earlier open-source OneClaw desktop client (legacy).**
+> It packaged [OpenClaw](https://github.com/openclaw/openclaw) into an Electron app (first commit February 2026; last release [v2026.528.0](https://github.com/oneclaw/oneclaw/releases/tag/v2026.528.0), May 30, 2026).
+> It is no longer the current OneClaw product, and this repository has not been updated since May 2026.
+> The current OneClaw Desktop is distributed from **[oneclaw.net/download](https://www.oneclaw.net/download)** and runs on the independently developed **OneClaw Runtime**, not OpenClaw.
+
+## What OneClaw is today
+
+OneClaw is a general-purpose personal AI agent with long-term memory for everyday life and work. It helps with research, plans, notes, personal projects, and agreed reminders and follow-ups. It is available through managed cloud hosting and OneClaw Desktop.
+
+- **Long-term memory** — keeps useful facts, preferences, and procedures across conversations; you can review, correct, or forget entries and control automatic learning and recall.
+- **Proactive follow-through** — agreed reminders, recurring summaries, and goal reviews, with user-controlled proactive settings and quiet hours.
+- **Connected tools** — research and work with files and services you authorize; external actions follow your permission and approval settings.
+- **Cloud or Desktop** — a cloud instance with available credits can keep running scheduled work after the browser closes; Desktop uses local files and tools while the computer and app are running.
+
+Learn more: [Use cases](https://www.oneclaw.net/use-cases) · [Guides](https://www.oneclaw.net/guides) · [FAQ](https://www.oneclaw.net/faq) · [Pricing](https://www.oneclaw.net/pricing) · [OneClaw vs OpenClaw](https://www.oneclaw.net/blog/oneclaw-vs-openclaw-difference)
+
+### 当前的 OneClaw
+
+OneClaw 是一个带长期记忆的通用个人 AI Agent，用于日常生活与工作：研究、计划、笔记、个人项目，以及约定好的提醒与跟进。可通过云端托管或 OneClaw Desktop 使用。当前版本运行在独立开发的 OneClaw Runtime 上，请到 [oneclaw.net/download](https://www.oneclaw.net/download) 下载最新桌面端。
+
+**本仓库是早期开源的 OneClaw 桌面客户端（旧版）**：它把 OpenClaw 打包成 Electron 应用（2026 年 2 月首次提交，最后一个版本 v2026.528.0 发布于 2026 年 5 月 30 日），现已不再是当前产品，本仓库自 2026 年 5 月后未再更新。
+
+---
+
+# Legacy desktop client documentation (旧版客户端文档)
+
+> Everything below describes the **legacy** OpenClaw-based desktop client in this repository (releases up to v2026.528.0). Features, channels, providers, and download links below apply to that legacy client only and do not describe the current OneClaw product.
+>
+> 以下内容仅描述本仓库中**基于 OpenClaw 的旧版桌面客户端**（截至 v2026.528.0），其中的功能、渠道、模型服务商与下载链接不代表当前 OneClaw 产品。
+
+<p align="center">
+  <em>Legacy tagline: "One Minute Install, One OpenClaw." — a zero-config <a href="https://github.com/openclaw/openclaw">OpenClaw</a> desktop client.</em>
 </p>
 
 <p align="center">
@@ -17,7 +52,7 @@
 
 ---
 
-## 🇨🇳 中文
+## 🇨🇳 中文（旧版客户端）
 
 ### ✨ 为什么选 OneClaw？
 
@@ -44,7 +79,9 @@ OneClaw 把 [OpenClaw](https://github.com/openclaw/openclaw) 打包成一个**�
 | 🖋️ **终端命令** | 自动安装 `openclaw` 命令到 PATH，终端也能用 |
 | 🌐 **国内网络优化** | 预置镜像配置，国内网络环境也能顺畅使用 |
 
-### 📦 下载安装
+### 📦 下载安装（旧版）
+
+> 当前 OneClaw Desktop 请到 [oneclaw.net/download](https://www.oneclaw.net/download) 下载。以下为旧版客户端的安装包。
 
 前往 [Releases 页面](https://github.com/oneclaw/oneclaw/releases/latest) 下载对应平台的安装包：
 
@@ -119,7 +156,7 @@ A: 飞书、企业微信、钉钉、QQ Bot、微信。在设置 → 渠道 中�
 
 ---
 
-## 🇬🇧 English
+## 🇬🇧 English (legacy client)
 
 ### ✨ Why OneClaw?
 
@@ -146,7 +183,9 @@ Its goal is simple: **AI that gets things done, not just chats.** 🎯
 | 🖋️ **Terminal Command** | Auto-installs `openclaw` command to PATH |
 | 🌐 **China-Friendly** | Pre-configured mirror defaults for smoother experience in China |
 
-### 📦 Download
+### 📦 Download (legacy)
+
+> For the current OneClaw Desktop, go to [oneclaw.net/download](https://www.oneclaw.net/download). The installers below are for the legacy client.
 
 Head to the [Releases page](https://github.com/oneclaw/oneclaw/releases/latest) and grab the installer for your platform:
 
